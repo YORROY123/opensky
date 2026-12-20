@@ -45,7 +45,7 @@ Opensky can click and type in apps with your desktop permissions. A model can mi
 
 ### Custom gateways
 
-Only connect to a server you trust to see your screen and suggest desktop actions. Use HTTPS for remote servers. HTTP works on `localhost`, `127.0.0.1` and `[::1]`. Since 0.9.0, HTTP also works for private network addresses (10.x, 172.16–31.x, 192.168.x, `.local` and IPv6 local addresses). Opensky warns you first, because others on a shared network could read your screenshots and key.
+Only connect to a server you trust to see your screen and suggest desktop actions. Use HTTPS for remote servers. HTTP works on `localhost`, `127.0.0.1` and `[::1]`. Since 0.9.0, HTTP also works for private network addresses (10.x, 172.16–31.x, 192.168.x, 100.64–127.x as used by Tailscale, `.local` and IPv6 local addresses). Opensky warns you first, because others on a shared network could read your screenshots and key.
 
 **When you connect a server in setup**, Opensky asks it for its model list, then sends up to four models a tiny picture with two colors to find out which ones can see. It doesn’t send your screen until you ask for something.
 

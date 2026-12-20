@@ -76,6 +76,9 @@ test("an unencrypted server address must be on this computer or the home network
     "http://192.168.1.20:8080/v1",
     "http://10.0.0.4/v1",
     "http://172.20.0.4/v1",
+    "http://100.64.0.1/v1",
+    "http://100.101.102.103:4000/v1",
+    "http://100.127.255.254/v1",
     "http://studio.local:1234/v1",
     "http://[fd00::1]:8080/v1",
     "https://gateway.example.com/v1",
@@ -84,6 +87,8 @@ test("an unencrypted server address must be on this computer or the home network
   for (const url of [
     "http://gateway.example.com/v1",
     "http://172.32.0.4/v1",
+    "http://100.63.255.255/v1",
+    "http://100.128.0.1/v1",
     "http://192.168.1.20.example.com/v1",
     "http://169.254.169.254/v1",
     "http://11.0.0.1/v1",
